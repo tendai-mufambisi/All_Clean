@@ -109,9 +109,17 @@
     setInterval(() => showSlide((current + 1) % slides.length), DURATION);
   }
 
-  // 4. Scroll Reveal
+  // 4. Staggered Scroll Reveal
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && revealEls.length) {
+    revealEls.forEach((el) => {
+      const parent = el.parentElement;
+      if (parent) {
+        const siblings = Array.from(parent.children).filter((c) => c.classList.contains('reveal'));
+        const idx = siblings.indexOf(el);
+        if (idx > 0) el.style.transitionDelay = `${Math.min(idx * 90, 360)}ms`;
+      }
+    });
     const io = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -121,23 +129,29 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.1 }
     );
     revealEls.forEach((el) => io.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add('in-view'));
   }
 
-  // 5. Parallax Scroll
+  // 5. Parallax Scroll (Bands + Stacked About Photos)
   const parallaxBgs = Array.from(document.querySelectorAll('.parallax-bg'));
-  if (parallaxBgs.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const stackedSub = document.querySelector('.stacked-sub');
+  if ((parallaxBgs.length || stackedSub) && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     let ticking = false;
     const updateParallax = () => {
       parallaxBgs.forEach((bg) => {
         const rect = bg.parentElement.getBoundingClientRect();
-        const offset = (rect.top - window.innerHeight / 2) * 0.14;
+        const offset = (rect.top - window.innerHeight / 2) * 0.16;
         bg.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
       });
+      if (stackedSub) {
+        const rect = stackedSub.parentElement.getBoundingClientRect();
+        const offset = (rect.top - window.innerHeight / 2) * -0.06;
+        stackedSub.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
+      }
       ticking = false;
     };
     window.addEventListener('scroll', () => {
