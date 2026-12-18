@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /blog-template.html
+
+Sitemap: https://allclean.digitsdigital.co.zw/sitemap.xml

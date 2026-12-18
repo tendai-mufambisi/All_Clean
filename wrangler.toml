@@ -1,0 +1,7 @@
+name = "allclean"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "allclean-media"

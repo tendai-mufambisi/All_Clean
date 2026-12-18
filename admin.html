@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | All Clean</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="icon" href="/assets/img/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/admin.css?v=1" />
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-view" class="login-wrap">
+    <form id="login-form" class="login-card">
+      <img src="/assets/img/logo.jpg" alt="All Clean" class="login-logo" />
+      <h1>All Clean Admin</h1>
+      <p>Sign in to manage website photos, services, FAQs, and blog articles.</p>
+      <div class="field">
+        <label for="login-password">Password</label>
+        <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter admin password" />
+      </div>
+      <div id="login-error" class="form-msg error" hidden></div>
+      <button type="submit" id="login-btn" class="btn btn-primary btn-block">Sign In</button>
+      <a href="/" class="back-link">&larr; Back to website</a>
+    </form>
+  </div>
+
+  <!-- Dashboard Shell -->
+  <div id="app-view" class="admin-shell" hidden>
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-brand">
+        <img src="/assets/img/logo.jpg" alt="All Clean" />
+        <div><strong>ALL CLEAN</strong><span>Site Manager</span></div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-group">Overview</div>
+        <button type="button" class="nav-item active" data-tab="dashboard">Dashboard</button>
+        <div class="nav-group">Website content</div>
+        <button type="button" class="nav-item" data-tab="hero">Hero slideshow</button>
+        <button type="button" class="nav-item" data-tab="sections">Section photos</button>
+        <button type="button" class="nav-item" data-tab="gallery">Gallery</button>
+        <button type="button" class="nav-item" data-tab="services">Service cards</button>
+        <button type="button" class="nav-item" data-tab="banners">Page banners</button>
+        <button type="button" class="nav-item" data-tab="articles">Articles</button>
+        <button type="button" class="nav-item" data-tab="faqs">FAQs</button>
+        <div class="nav-group">Account</div>
+        <button type="button" class="nav-item" data-tab="password">Password</button>
+      </nav>
+      <div class="sidebar-foot">
+        <a href="/" target="_blank" rel="noopener" class="foot-link">View website &nearr;</a>
+        <button id="logout-btn" type="button" class="foot-link danger">Sign out</button>
+      </div>
+    </aside>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="mobile-menu-btn" type="button" class="mobile-menu-btn">&#9776; Menu</button>
+        <span id="toast" class="toast" hidden></span>
+      </header>
+      <div id="panel-content" class="panel-content"></div>
+    </main>
+  </div>
+
+  <input id="hidden-file-input" type="file" accept="image/*" hidden />
+  <script src="/assets/js/admin.js?v=1"></script>
+</body>
+</html>
