@@ -6,45 +6,45 @@ export const DEFAULT_MEDIA = {
   hero_3: { label: 'Hero Slide 3 — Industrial Floor Care Equipment', url: '/assets/img/hero-3.jpg' },
   hero_4: { label: 'Hero Slide 4 — Deep Disinfection & PPE Teams', url: '/assets/img/hero-4.jpg' },
   about_1: { label: 'About Stacked Photo (Primary)', url: '/assets/img/service-office.jpg' },
-  about_2: { label: 'About Stacked Photo (Secondary)', url: '/assets/img/service-desk.jpg' },
+  about_2: { label: 'About Stacked Photo (Secondary)', url: '/assets/img/products/detergent-1.jpg' },
   parallax_1: { label: 'Mid-Page Parallax Band', url: '/assets/img/service-floor.jpg' },
   parallax_2: { label: 'Bottom CTA Parallax Band', url: '/assets/img/service-carpet.jpg' },
-  gallery_1: { label: 'Gallery 1 — Commercial Cleaning Cart', url: '/assets/img/hero-1.jpg' },
+  gallery_1: { label: 'Gallery 1 — All Clean Detergent Range', url: '/assets/img/products/detergent-2.jpg' },
   gallery_2: { label: 'Gallery 2 — Office Workstation Care', url: '/assets/img/hero-2.jpg' },
   gallery_3: { label: 'Gallery 3 — Floor Care Machinery', url: '/assets/img/hero-3.jpg' },
-  gallery_4: { label: 'Gallery 4 — PPE Sanitisation', url: '/assets/img/hero-4.jpg' },
-  gallery_5: { label: 'Gallery 5 — Tiled Floor Maintenance', url: '/assets/img/service-floor.jpg' },
-  gallery_6: { label: 'Gallery 6 — Deep Carpet Care', url: '/assets/img/service-brush.jpg' },
+  gallery_4: { label: 'Gallery 4 — Activated Carbon (Mining)', url: '/assets/img/products/activated-carbon.jpg' },
+  gallery_5: { label: 'Gallery 5 — Caustic Soda Flakes', url: '/assets/img/products/caustic-soda.jpg' },
+  gallery_6: { label: 'Gallery 6 — Industrial Pigments', url: '/assets/img/products/pigments.jpg' },
   banner_about: { label: 'Page Banner — About', url: '/assets/img/service-office.jpg' },
   banner_services: { label: 'Page Banner — Services', url: '/assets/img/hero-3.jpg' },
-  banner_faq: { label: 'Page Banner — FAQ', url: '/assets/img/service-desk.jpg' },
+  banner_faq: { label: 'Page Banner — FAQ', url: '/assets/img/hero-1.jpg' },
   banner_blog: { label: 'Page Banner — Blog', url: '/assets/img/hero-2.jpg' },
   banner_contact: { label: 'Page Banner — Contact', url: '/assets/img/hero-1.jpg' }
 };
 
 export const DEFAULT_SERVICES = [
   {
-    id: 'commercial-cleaning',
-    title: 'Commercial & Industrial Cleaning',
-    category: 'Cleaning Services',
-    summary: 'Contract cleaning for offices, mines, factories, hospitals, schools, and retail complexes across Zimbabwe.',
-    image: '/assets/img/hero-1.jpg',
+    id: 'mining-water-chemicals',
+    title: 'Mining & Water Treatment Chemicals',
+    category: 'Industrial & Mining',
+    summary: 'Caustic soda flakes, activated carbon, iron oxide pigments, and specialised chemicals for mining and water treatment.',
+    image: '/assets/img/products/caustic-soda.jpg',
     active: true
   },
   {
     id: 'detergent-manufacturing',
     title: 'Detergent & Chemical Manufacturing',
     category: 'Manufacturing',
-    summary: 'High-concentration industrial and domestic detergents formulated for maximum efficiency and lower chemical usage.',
-    image: '/assets/img/hero-2.jpg',
+    summary: 'High-concentration industrial, automotive, and domestic detergents formulated in Harare for maximum cleaning efficiency.',
+    image: '/assets/img/products/detergent-1.jpg',
     active: true
   },
   {
-    id: 'mining-water-chemicals',
-    title: 'Mining & Water Treatment Chemicals',
-    category: 'Industrial Supply',
-    summary: 'Specialised chemical supply for mineral processing plants, water treatment facilities, and heavy industry.',
-    image: '/assets/img/hero-3.jpg',
+    id: 'commercial-cleaning',
+    title: 'Commercial & Industrial Cleaning',
+    category: 'Cleaning Services',
+    summary: 'Contract cleaning for offices, mines, factories, hospitals, schools, and retail complexes across Zimbabwe.',
+    image: '/assets/img/hero-1.jpg',
     active: true
   },
   {
@@ -75,8 +75,8 @@ export const DEFAULT_SERVICES = [
     id: 'ppe-sanitary-equipment',
     title: 'PPE, Sanitary Wear & Equipment',
     category: 'Products & Gear',
-    summary: 'Protective clothing, sanitary wear, car care products, and commercial floor-care machinery.',
-    image: '/assets/img/service-window.jpg',
+    summary: 'Protective clothing, linen savers, sanitary wear, car care products, and commercial floor-care machinery.',
+    image: '/assets/img/products/detergent-3.jpg',
     active: true
   },
   {
@@ -84,7 +84,7 @@ export const DEFAULT_SERVICES = [
     title: 'Cleaning & Detergent Training',
     category: 'Skills Development',
     summary: 'Practical training for domestic workers, professional cleaning teams, and entrepreneurs making detergents.',
-    image: '/assets/img/service-desk.jpg',
+    image: '/assets/img/service-office.jpg',
     active: true
   }
 ];

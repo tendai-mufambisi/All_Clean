@@ -67,10 +67,10 @@
 
   if (slides.length) {
     const lines = [
-      'We clean commercial offices & industrial facilities',
-      'We manufacture concentrated cleaning & mining detergents',
-      'We supply PPE, sanitary wear & floor care equipment',
-      'We deliver deep sanitisation, carpet care & fumigation'
+      'Your trusted partner in cleaning detergents, mining chemicals and professional hygiene solutions.',
+      'We manufacture concentrated cleaning, mining & water treatment chemicals.',
+      'We supply PPE, sanitary wear, car care & commercial floor equipment.',
+      'We deliver commercial, industrial, post-construction & deep cleaning.'
     ];
     const captions = [
       'Commercial & Industrial Cleaning',
