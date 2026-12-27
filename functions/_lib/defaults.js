@@ -5,7 +5,7 @@ export const DEFAULT_MEDIA = {
   hero_2: { label: 'Hero Slide 2 — Office & Workstation Sanitisation', url: '/assets/img/hero-2.jpg' },
   hero_3: { label: 'Hero Slide 3 — Industrial Floor Care Equipment', url: '/assets/img/hero-3.jpg' },
   hero_4: { label: 'Hero Slide 4 — Deep Disinfection & PPE Teams', url: '/assets/img/hero-4.jpg' },
-  about_1: { label: 'About Stacked Photo (Primary)', url: '/assets/img/service-office.jpg' },
+  about_1: { label: 'About Stacked Photo (Primary)', url: '/assets/img/hero-1.jpg' },
   about_2: { label: 'About Stacked Photo (Secondary)', url: '/assets/img/products/detergent-1.jpg' },
   parallax_1: { label: 'Mid-Page Parallax Band', url: '/assets/img/service-floor.jpg' },
   parallax_2: { label: 'Bottom CTA Parallax Band', url: '/assets/img/service-carpet.jpg' },
@@ -14,10 +14,10 @@ export const DEFAULT_MEDIA = {
   gallery_3: { label: 'Gallery 3 — Floor Care Machinery', url: '/assets/img/hero-3.jpg' },
   gallery_4: { label: 'Gallery 4 — Activated Carbon (Mining)', url: '/assets/img/products/activated-carbon.jpg' },
   gallery_5: { label: 'Gallery 5 — Caustic Soda Flakes', url: '/assets/img/products/caustic-soda.jpg' },
-  gallery_6: { label: 'Gallery 6 — Industrial Pigments', url: '/assets/img/products/pigments.jpg' },
+  gallery_6: { label: 'Gallery 6 — All Clean Floor Polish Range', url: '/assets/img/products/detergent-6.jpg' },
   banner_about: { label: 'Page Banner — About', url: '/assets/img/service-office.jpg' },
   banner_services: { label: 'Page Banner — Services', url: '/assets/img/hero-3.jpg' },
-  banner_faq: { label: 'Page Banner — FAQ', url: '/assets/img/hero-1.jpg' },
+  banner_faq: { label: 'Page Banner — FAQ', url: '/assets/img/hero-2.jpg' },
   banner_blog: { label: 'Page Banner — Blog', url: '/assets/img/hero-2.jpg' },
   banner_contact: { label: 'Page Banner — Contact', url: '/assets/img/hero-1.jpg' }
 };
@@ -52,7 +52,7 @@ export const DEFAULT_SERVICES = [
     title: 'Deep Cleaning & Post-Construction',
     category: 'Cleaning Services',
     summary: 'Thorough post-build cleanup, deep sanitisation, and hygiene restoration for commercial and residential spaces.',
-    image: '/assets/img/hero-4.jpg',
+    image: '/assets/img/service-floor.jpg',
     active: true
   },
   {
@@ -60,7 +60,7 @@ export const DEFAULT_SERVICES = [
     title: 'Carpet, Upholstery & Laundry Care',
     category: 'Specialist Care',
     summary: 'Deep extraction cleaning for carpets, upholstery, curtains, blankets, and institutional laundry.',
-    image: '/assets/img/service-carpet.jpg',
+    image: '/assets/img/service-carpet-deep.jpg',
     active: true
   },
   {
@@ -68,7 +68,7 @@ export const DEFAULT_SERVICES = [
     title: 'Fumigation & Pest Control',
     category: 'Hygiene Solutions',
     summary: 'Targeted fumigation and pest management for warehouses, offices, hospitality venues, and homes.',
-    image: '/assets/img/service-floor.jpg',
+    image: '/assets/img/hero-4.jpg',
     active: true
   },
   {
@@ -76,7 +76,7 @@ export const DEFAULT_SERVICES = [
     title: 'PPE, Sanitary Wear & Equipment',
     category: 'Products & Gear',
     summary: 'Protective clothing, linen savers, sanitary wear, car care products, and commercial floor-care machinery.',
-    image: '/assets/img/products/detergent-3.jpg',
+    image: '/assets/img/service-office.jpg',
     active: true
   },
   {
@@ -84,7 +84,7 @@ export const DEFAULT_SERVICES = [
     title: 'Cleaning & Detergent Training',
     category: 'Skills Development',
     summary: 'Practical training for domestic workers, professional cleaning teams, and entrepreneurs making detergents.',
-    image: '/assets/img/service-office.jpg',
+    image: '/assets/img/service-carpet.jpg',
     active: true
   }
 ];
