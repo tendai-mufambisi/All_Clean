@@ -1,25 +1,25 @@
 export const SITE_URL = 'https://allclean.digitsdigital.co.zw';
 
 export const DEFAULT_MEDIA = {
-  hero_1: { label: 'Hero Slide 1 — Commercial Hallway & Facility Care', url: '/assets/img/hero-1.jpg' },
-  hero_2: { label: 'Hero Slide 2 — Office & Workstation Sanitisation', url: '/assets/img/hero-2.jpg' },
-  hero_3: { label: 'Hero Slide 3 — Industrial Floor Care Equipment', url: '/assets/img/hero-3.jpg' },
-  hero_4: { label: 'Hero Slide 4 — Deep Disinfection & PPE Teams', url: '/assets/img/hero-4.jpg' },
-  about_1: { label: 'About Stacked Photo (Primary)', url: '/assets/img/hero-1.jpg' },
-  about_2: { label: 'About Stacked Photo (Secondary)', url: '/assets/img/products/detergent-1.jpg' },
-  parallax_1: { label: 'Mid-Page Parallax Band', url: '/assets/img/service-floor.jpg' },
-  parallax_2: { label: 'Bottom CTA Parallax Band', url: '/assets/img/service-carpet.jpg' },
-  gallery_1: { label: 'Gallery 1 — All Clean Detergent Range', url: '/assets/img/products/detergent-2.jpg' },
-  gallery_2: { label: 'Gallery 2 — Office Workstation Care', url: '/assets/img/hero-2.jpg' },
-  gallery_3: { label: 'Gallery 3 — Floor Care Machinery', url: '/assets/img/hero-3.jpg' },
+  hero_1: { label: 'Hero Slide 1 — All Clean Cleaning Team', url: '/assets/img/team-lobby.jpg' },
+  hero_2: { label: 'Hero Slide 2 — All Clean Product Range', url: '/assets/img/products/product-range.jpg' },
+  hero_3: { label: 'Hero Slide 3 — Carpet & Upholstery Care', url: '/assets/img/service-upholstery.jpg' },
+  hero_4: { label: 'Hero Slide 4 — On-Site Cleaning Crew', url: '/assets/img/team-stairs.jpg' },
+  about_1: { label: 'About Stacked Photo (Primary) — Product Range', url: '/assets/img/products/product-range.jpg' },
+  about_2: { label: 'About Stacked Photo (Secondary) — Our Team', url: '/assets/img/team-lobby.jpg' },
+  parallax_1: { label: 'Mid-Page Parallax Band', url: '/assets/img/service-upholstery.jpg' },
+  parallax_2: { label: 'Bottom CTA Parallax Band', url: '/assets/img/team-lobby.jpg' },
+  gallery_1: { label: 'Gallery 1 — All Clean Product Range', url: '/assets/img/products/product-range.jpg' },
+  gallery_2: { label: 'Gallery 2 — Carpet & Upholstery Care', url: '/assets/img/service-upholstery.jpg' },
+  gallery_3: { label: 'Gallery 3 — On-Site Cleaning Crew', url: '/assets/img/team-stairs.jpg' },
   gallery_4: { label: 'Gallery 4 — Activated Carbon (Mining)', url: '/assets/img/products/activated-carbon.jpg' },
   gallery_5: { label: 'Gallery 5 — Caustic Soda Flakes', url: '/assets/img/products/caustic-soda.jpg' },
-  gallery_6: { label: 'Gallery 6 — All Clean Floor Polish Range', url: '/assets/img/products/detergent-6.jpg' },
-  banner_about: { label: 'Page Banner — About', url: '/assets/img/service-office.jpg' },
-  banner_services: { label: 'Page Banner — Services', url: '/assets/img/hero-3.jpg' },
-  banner_faq: { label: 'Page Banner — FAQ', url: '/assets/img/hero-2.jpg' },
-  banner_blog: { label: 'Page Banner — Blog', url: '/assets/img/hero-2.jpg' },
-  banner_contact: { label: 'Page Banner — Contact', url: '/assets/img/hero-1.jpg' }
+  gallery_6: { label: 'Gallery 6 — Fumigation & Termite Control', url: '/assets/img/service-fumigation.jpg' },
+  banner_about: { label: 'Page Banner — About', url: '/assets/img/team-lobby.jpg' },
+  banner_services: { label: 'Page Banner — Services', url: '/assets/img/products/product-range.jpg' },
+  banner_faq: { label: 'Page Banner — FAQ', url: '/assets/img/team-stairs.jpg' },
+  banner_blog: { label: 'Page Banner — Blog', url: '/assets/img/service-upholstery.jpg' },
+  banner_contact: { label: 'Page Banner — Contact', url: '/assets/img/team-lobby.jpg' }
 };
 
 export const DEFAULT_SERVICES = [
@@ -36,7 +36,7 @@ export const DEFAULT_SERVICES = [
     title: 'Detergent & Chemical Manufacturing',
     category: 'Manufacturing',
     summary: 'High-concentration industrial, automotive, and domestic detergents formulated in Harare for maximum cleaning efficiency.',
-    image: '/assets/img/products/detergent-1.jpg',
+    image: '/assets/img/products/product-range.jpg',
     active: true
   },
   {
@@ -44,7 +44,7 @@ export const DEFAULT_SERVICES = [
     title: 'Commercial & Industrial Cleaning',
     category: 'Cleaning Services',
     summary: 'Contract cleaning for offices, mines, factories, hospitals, schools, and retail complexes across Zimbabwe.',
-    image: '/assets/img/hero-1.jpg',
+    image: '/assets/img/team-lobby.jpg',
     active: true
   },
   {
@@ -52,7 +52,7 @@ export const DEFAULT_SERVICES = [
     title: 'Deep Cleaning & Post-Construction',
     category: 'Cleaning Services',
     summary: 'Thorough post-build cleanup, deep sanitisation, and hygiene restoration for commercial and residential spaces.',
-    image: '/assets/img/service-floor.jpg',
+    image: '/assets/img/team-stairs.jpg',
     active: true
   },
   {
@@ -60,7 +60,7 @@ export const DEFAULT_SERVICES = [
     title: 'Carpet, Upholstery & Laundry Care',
     category: 'Specialist Care',
     summary: 'Deep extraction cleaning for carpets, upholstery, curtains, blankets, and institutional laundry.',
-    image: '/assets/img/service-carpet-deep.jpg',
+    image: '/assets/img/service-upholstery.jpg',
     active: true
   },
   {
@@ -68,7 +68,7 @@ export const DEFAULT_SERVICES = [
     title: 'Fumigation & Pest Control',
     category: 'Hygiene Solutions',
     summary: 'Targeted fumigation and pest management for warehouses, offices, hospitality venues, and homes.',
-    image: '/assets/img/hero-4.jpg',
+    image: '/assets/img/service-fumigation.jpg',
     active: true
   },
   {
@@ -76,7 +76,7 @@ export const DEFAULT_SERVICES = [
     title: 'PPE, Sanitary Wear & Equipment',
     category: 'Products & Gear',
     summary: 'Protective clothing, linen savers, sanitary wear, car care products, and commercial floor-care machinery.',
-    image: '/assets/img/service-office.jpg',
+    image: '/assets/img/products/linen-savers.jpg',
     active: true
   },
   {
@@ -84,7 +84,7 @@ export const DEFAULT_SERVICES = [
     title: 'Cleaning & Detergent Training',
     category: 'Skills Development',
     summary: 'Practical training for domestic workers, professional cleaning teams, and entrepreneurs making detergents.',
-    image: '/assets/img/service-carpet.jpg',
+    image: '/assets/img/team-stairs.jpg',
     active: true
   }
 ];
@@ -127,7 +127,7 @@ export const DEFAULT_POSTS = [
     slug: 'commercial-office-cleaning-checklist-harare',
     title: 'Commercial Office Cleaning Checklist for Harare Businesses',
     summary: 'A practical daily, weekly, and monthly cleaning checklist for Harare offices, reception areas, washrooms, and high-touch surfaces.',
-    cover: '/assets/img/hero-2.jpg',
+    cover: '/assets/img/team-lobby.jpg',
     status: 'published',
     publishedAt: '2026-12-10T08:00:00Z',
     author: 'All Clean Team',
@@ -152,7 +152,7 @@ export const DEFAULT_POSTS = [
     slug: 'industrial-detergents-vs-retail-cleaners-zimbabwe',
     title: 'Concentrated Industrial Detergents vs. Retail Cleaners: What Saves More in Zimbabwe?',
     summary: 'Compare concentrated commercial detergents with off-the-shelf retail cleaners on dilution ratios, cost per litre, and cleaning performance.',
-    cover: '/assets/img/hero-3.jpg',
+    cover: '/assets/img/products/product-range.jpg',
     status: 'published',
     publishedAt: '2026-12-12T08:00:00Z',
     author: 'All Clean Team',
@@ -171,7 +171,7 @@ export const DEFAULT_POSTS = [
     slug: 'post-construction-deep-cleaning-guide-harare',
     title: 'How to Plan Post-Construction & Deep Sanitisation Cleaning in Harare',
     summary: 'Step-by-step guide to clearing fine builder dust, paint spots, and residues before handing over a newly built or renovated property in Zimbabwe.',
-    cover: '/assets/img/hero-4.jpg',
+    cover: '/assets/img/team-stairs.jpg',
     status: 'published',
     publishedAt: '2026-12-15T08:00:00Z',
     author: 'All Clean Team',

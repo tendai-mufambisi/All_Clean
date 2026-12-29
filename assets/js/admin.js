@@ -148,7 +148,7 @@
 
   function renderServices() {
     if (state.editingServiceIdx !== null) {
-      const s = state.services[state.editingServiceIdx] || { id: '', title: '', category: 'Cleaning Services', summary: '', image: '/assets/img/hero-1.jpg' };
+      const s = state.services[state.editingServiceIdx] || { id: '', title: '', category: 'Cleaning Services', summary: '', image: '/assets/img/team-lobby.jpg' };
       return `
         <h1 class="page-title">${state.editingServiceIdx === -1 ? 'Add Service Card' : 'Edit Service Card'}</h1>
         <p class="page-sub">Update service title, category, summary, and photo.</p>
@@ -262,7 +262,7 @@
           <div class="field">
             <label>Cover Photo URL</label>
             <div style="display:flex;gap:8px;">
-              <input id="post-cover" value="${esc(p.cover || '/assets/img/hero-2.jpg')}" />
+              <input id="post-cover" value="${esc(p.cover || '/assets/img/team-lobby.jpg')}" />
               <button type="button" id="post-cover-upload" class="btn btn-secondary">Upload Cover</button>
             </div>
           </div>
@@ -302,7 +302,7 @@
           .map(
             (p) => `
           <div class="list-row">
-            <img class="row-thumb" src="${esc(p.cover || '/assets/img/hero-2.jpg')}" alt="${esc(p.title)}" />
+            <img class="row-thumb" src="${esc(p.cover || '/assets/img/team-lobby.jpg')}" alt="${esc(p.title)}" />
             <div>
               <div class="row-title">${esc(p.title)}</div>
               <div class="row-meta"><span class="badge ${p.status}">${esc(p.status)}</span> /blog/${esc(p.slug)}</div>
@@ -452,7 +452,7 @@
     // Articles
     const newPostBtn = document.getElementById('new-post-btn');
     if (newPostBtn) newPostBtn.onclick = () => {
-      state.editingPost = { _isNew: true, title: '', slug: '', summary: '', cover: '/assets/img/hero-2.jpg', status: 'published', body: '<h2>Section heading</h2>\n<p>Write your article here...</p>' };
+      state.editingPost = { _isNew: true, title: '', slug: '', summary: '', cover: '/assets/img/team-lobby.jpg', status: 'published', body: '<h2>Section heading</h2>\n<p>Write your article here...</p>' };
       render();
     };
     const postCancel = document.getElementById('post-cancel');

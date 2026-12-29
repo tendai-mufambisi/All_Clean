@@ -58,7 +58,7 @@ export async function onRequestPost({ env, request }) {
   const title = String(body?.title || '').trim();
   const slug = slugify(body?.slug || title);
   const summary = String(body?.summary || '').trim().slice(0, 160);
-  const cover = String(body?.cover || '/assets/img/hero-2.jpg').trim();
+  const cover = String(body?.cover || '/assets/img/team-lobby.jpg').trim();
   const status = body?.status === 'draft' ? 'draft' : 'published';
   const postBody = String(body?.body || '').trim();
 

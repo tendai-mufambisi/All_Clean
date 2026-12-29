@@ -38,7 +38,7 @@ export async function onRequestGet({ env, request, params }) {
     .slice(0, 3);
 
   const canonical = `${SITE_URL}/blog/${post.slug}`;
-  const coverUrl = post.cover || '/assets/img/hero-2.jpg';
+  const coverUrl = post.cover || '/assets/img/team-lobby.jpg';
   const fullCover = coverUrl.startsWith('http') ? coverUrl : `${SITE_URL}${coverUrl}`;
 
   const moreHtml = allPosts.length
@@ -53,7 +53,7 @@ export async function onRequestGet({ env, request, params }) {
               (p) => `
             <article class="blog-card">
               <a href="/blog/${esc(p.slug)}" class="blog-card-img">
-                <img src="${esc(p.cover || '/assets/img/hero-2.jpg')}" alt="${esc(p.title)}" loading="lazy" />
+                <img src="${esc(p.cover || '/assets/img/team-lobby.jpg')}" alt="${esc(p.title)}" loading="lazy" />
               </a>
               <div class="blog-card-body">
                 <span class="blog-date">${esc(fmtDate(p.publishedAt))}</span>

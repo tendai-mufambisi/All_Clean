@@ -41,7 +41,7 @@ export async function onRequestGet({ env, request }) {
           (p) => `
       <article class="blog-card reveal">
         <a href="/blog/${esc(p.slug)}" class="blog-card-img">
-          <img src="${esc(p.cover || '/assets/img/hero-2.jpg')}" alt="${esc(p.title)}" loading="lazy" />
+          <img src="${esc(p.cover || '/assets/img/team-lobby.jpg')}" alt="${esc(p.title)}" loading="lazy" />
         </a>
         <div class="blog-card-body">
           <span class="blog-date">${esc(fmtDate(p.publishedAt))}</span>

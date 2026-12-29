@@ -27,7 +27,7 @@ export async function onRequestPost({ env, request }) {
       title: String(item.title || '').trim(),
       category: String(item.category || 'Cleaning Solutions').trim(),
       summary: String(item.summary || '').trim(),
-      image: String(item.image || '/assets/img/hero-1.jpg').trim(),
+      image: String(item.image || '/assets/img/team-lobby.jpg').trim(),
       active: item.active !== false
     }))
     .filter((item) => item.title && item.summary);
